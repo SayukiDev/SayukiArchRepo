@@ -2,6 +2,11 @@ name: Package repository
 
 on:
   workflow_dispatch:
+    inputs:
+      force:
+        description: 変更がなくても全部作り直して公開する
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths:
@@ -14,6 +19,8 @@ jobs:
   # sources.json の versions (公開済みの versions.json) と見比べ、取得元に変更がなければビルドも公開もしない
   repo:
     uses: SayukiDev/ArchBuilder/.github/workflows/build-repo.yml@master
+    with:
+      force: ${{ github.event_name == 'workflow_dispatch' && inputs.force }}
     permissions:
       contents: read
       pages: write
