@@ -1,0 +1,7 @@
+{
+  "name": "sayuki",
+  "versions": "https://sayukidev.github.io/SayukiArchRepo/versions.json",
+  "sources": [
+    { "repo": "SayukiDev/VRCFaceTrackingGO", "tag": "latest", "from": "arch" }
+  ]
+}

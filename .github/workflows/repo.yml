@@ -1,0 +1,23 @@
+name: Package repository
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - sources.json
+      - .github/workflows/repo.yml
+  schedule:
+    - cron: "0 */6 * * *"
+
+jobs:
+  # sources.json の versions (公開済みの versions.json) と見比べ、取得元に変更がなければビルドも公開もしない
+  repo:
+    uses: SayukiDev/ArchBuilder/.github/workflows/build-repo.yml@master
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    # 署名する場合は sources.json に gpg_key を書き、シークレット GPG_PRIVATE_KEY を登録する
+    # secrets:
+    #   gpg_private_key: ${{ secrets.GPG_PRIVATE_KEY }}
