@@ -21,6 +21,11 @@
       "repo": "SayukiDev/BSManager",
       "tag": "latest",
       "from": "arch"
+    },
+    {
+      "repo": "SayukiDev/OVR-Booter",
+      "tag": "latest",
+      "from": "arch"
     }
   ]
 }
