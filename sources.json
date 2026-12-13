@@ -2,6 +2,20 @@
   "name": "sayuki",
   "versions": "https://sayukidev.github.io/SayukiArchRepo/versions.json",
   "sources": [
-    { "repo": "SayukiDev/VRCFaceTrackingGO", "tag": "latest", "from": "arch" }
+    {
+      "repo": "SayukiDev/VRCFaceTrackingGO",
+      "tag": "latest",
+      "from": "arch"
+    },
+    {
+      "repo": "SayukiDev/OVR-Utils",
+      "tag": "latest",
+      "from": "arch"
+    },
+    {
+      "repo": "SayukiDev/WayvrLiteMd3",
+      "tag": "latest",
+      "from": "arch"
+    }
   ]
 }
