@@ -20,5 +20,6 @@ Server = https://sayukidev.github.io/SayukiArchRepo/$arch
 | vrcfacetrackinggo | [SayukiDev/VRCFaceTrackingGO](https://github.com/SayukiDev/VRCFaceTrackingGO) |
 | ovr-utils | [SayukiDev/OVR-Utils](https://github.com/SayukiDev/OVR-Utils) (x86_64 のみ) |
 | wayvr-lite-md3-git | [SayukiDev/WayvrLiteMd3](https://github.com/SayukiDev/WayvrLiteMd3) (x86_64 のみ) |
+| bsmanager | [SayukiDev/BSManager](https://github.com/SayukiDev/BSManager) (x86_64 のみ) |
 
 追加するときは `sources.json` の `sources` に足します。

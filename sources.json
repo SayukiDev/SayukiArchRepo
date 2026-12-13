@@ -16,6 +16,11 @@
       "repo": "SayukiDev/WayvrLiteMd3",
       "tag": "latest",
       "from": "arch"
+    },
+    {
+      "repo": "SayukiDev/BSManager",
+      "tag": "latest",
+      "from": "arch"
     }
   ]
 }
