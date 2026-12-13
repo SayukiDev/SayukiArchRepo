@@ -8,7 +8,7 @@ on:
         type: boolean
         default: false
   push:
-    branches: [main]
+    branches: [master]
     paths:
       - sources.json
       - .github/workflows/repo.yml
