@@ -26,6 +26,11 @@
       "repo": "SayukiDev/OVR-Booter",
       "tag": "latest",
       "from": "arch"
+    },
+    {
+      "repo": "SayukiDev/vrchat-dfr-linux",
+      "tag": "latest",
+      "from": "arch"
     }
   ]
 }
